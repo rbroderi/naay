@@ -10,7 +10,7 @@ documentation = "https://rbroderi.github.io/naay"
 
 [dependencies]
 thiserror = "2"
-tailcall = "1.0"
+tailcall = "2.2"
 
 [profile.release]
 debug-assertions = false
